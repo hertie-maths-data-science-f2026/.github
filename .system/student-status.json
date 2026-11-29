@@ -6,7 +6,7 @@
   "student_console": false,
   "semester_start": "2026-08-31",
   "semester_end": "2026-11-27",
-  "generated_at": "2026-11-29T10:05:41+00:00",
+  "generated_at": "2026-11-29T13:00:00+00:00",
   "timezone": "Europe/Berlin",
   "archive_datetime": "2027-04-01",
   "home_markdown": "Welcome to **Maths for Data Science** at the [Hertie School Data Science Lab]().\n\n**Questions?** Open an issue in this course's [GitHub organisation](https://github.com/hertie-maths-data-science-f2026) or contact the instructor directly.",
@@ -1505,8 +1505,8 @@
     {
       "id": "assignment-4:due",
       "kind": "due",
-      "when": "2026-11-29T23:59:00+01:00",
-      "sort_at": "2026-11-29T23:59:00+01:00",
+      "when": "2026-12-01T23:59:00+01:00",
+      "sort_at": "2026-12-01T23:59:00+01:00",
       "all_day": false,
       "title": "Assignment 4",
       "subtitle": "",
@@ -1780,8 +1780,8 @@
       "title": "Assignment 4",
       "subtitle": "Principal Components Analysis and Penalized Regression",
       "handout_datetime": "2026-11-10T07:00:00+01:00",
-      "due_datetime": "2026-11-29T23:59:00+01:00",
-      "grading_cutoff_datetime": "2026-12-09T23:59:00+01:00",
+      "due_datetime": "2026-12-01T23:59:00+01:00",
+      "grading_cutoff_datetime": "2026-12-11T23:59:00+01:00",
       "late_rule": "10% per day, up to 10 days",
       "cutoff_sentence": "What is on main at the late cutoff is what is marked.",
       "submit_via": "assignment_repo",
@@ -1791,7 +1791,7 @@
       "submit_url": "",
       "group": true,
       "team_formation": {
-        "closes_datetime": "2026-12-09T23:59:00+01:00",
+        "closes_datetime": "2026-12-11T23:59:00+01:00",
         "max_team_size": 4
       },
       "teams": [
